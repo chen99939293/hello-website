@@ -10,8 +10,8 @@ def hello_world():
     # 3. 這是要顯示在瀏覽器上的內容 (可以是 HTML)
     return """
     <h1>Hello, World!</h1>
-    <p>This is my personal introduction website.</p>
-    <p>I am learning Python, Git, and Docker!</p>
+    <p>Ross </p>
+    <p></p>
     """
 
 # (可選) 增加一個 /about 頁面
