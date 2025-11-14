@@ -7,11 +7,10 @@ app = Flask(__name__)
 # 告訴 Flask：當有人瀏覽網站的「首頁」(/) 時，要執行下面的函式。
 @app.route('/')
 def hello_world():
-    # 3. 這是要顯示在瀏覽器上的內容 (可以是 HTML)
     return """
-    <h1>Hello, World!</h1>
-    <p>Ross </p>
-    <p></p>
+    <h1>Ross's Website</h1>
+    <p>這是我用 Docker 和 Render 部署的網站！</p>
+    <p>我剛剛更新了這個網站！</p>
     """
 
 # (可選) 增加一個 /about 頁面
