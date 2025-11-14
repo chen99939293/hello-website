@@ -1,0 +1,9 @@
+# 忽略虛擬環境資料夾
+.venv
+
+# 忽略 Python 的快取檔案
+__pycache__/
+*.pyc
+
+# (可選) 忽略 VSCode 的設定資料夾
+.vscode
